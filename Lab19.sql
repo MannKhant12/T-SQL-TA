@@ -1,4 +1,4 @@
---hu yuglo
+--hu yuglo mann nang
 -- 1. Create Tables
 CREATE TABLE ONLINE_CUSTOMER (
     CID INT,
